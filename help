@@ -1,0 +1,7 @@
+# 1. Собрать проект заново
+npm run build
+
+# 2. Задеплоить на Firebase
+firebase deploy
+
+npm run deploy
